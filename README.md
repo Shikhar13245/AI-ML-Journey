@@ -6,7 +6,7 @@ This repository documents my progress as I learn Python, Data Science, Machine L
 
 I'm following the **CampusX 100 Days of Machine Learning** playlist and practising concepts through hands-on coding.
 
-📚 Projects & Practice
+Projects & Practice
 
 1. TMDB Movies API
 - Retrieved movie data using the TMDB API.
